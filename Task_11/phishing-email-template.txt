@@ -1,0 +1,19 @@
+Subject: Security Alert – Password Expiry Notification
+
+Dear User,
+
+We noticed that your email account password is set to expire today.
+
+To avoid temporary suspension of your account, please verify your
+credentials immediately by clicking the link below:
+
+Verify Account:
+http://security-verification.example/login
+
+If you do not verify your account within 24 hours, access to your email
+services may be restricted.
+
+Thank you for your cooperation.
+
+Regards,
+IT Security Team
